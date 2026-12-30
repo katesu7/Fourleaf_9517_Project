@@ -4,7 +4,7 @@
 
 How far can an image classifier get on 500 visually similar species with only 40 training images per class? This project compares hand-crafted features, a CNN trained from scratch and ImageNet transfer learning on a fixed subset of [iNaturalist 2021](https://github.com/visipedia/inat_comp/tree/master/2021), under one data split and one evaluation pipeline.
 
-Group project for UNSW COMP9517 (Computer Vision), 2026.
+[Five-person](https://github.com/katesu7/Fourleaf_9517_Project/graphs/contributors) group project for UNSW COMP9517 (Computer Vision), 2026.
 
 ## Results
 
@@ -36,15 +36,6 @@ What we learned:
 Limits: most configurations were trained with one random seed. The scratch runs on 20,000 and 129,378 images also differ in optimizer and epochs, so the gap between them is not a pure effect of data size.
 
 Full tables, ablations and robustness results are in [`results/`](results).
-
-## My part
-
-I (Kate Su, [@katesu7](https://github.com/katesu7)) worked on this in a group of five. My work:
-
-- the from-scratch ResNet18 pipeline: training, prediction, and the augmentation and optimizer experiments ([`src/scratch/`](src/scratch));
-- the training-set expansion from 20,000 to about 129,000 images: metadata, selective extraction from the official archive, and the image quality and duplicate scan ([`scripts/build_full_train_subset.py`](scripts/build_full_train_subset.py), [`scripts/scan_dataset_quality.py`](scripts/scan_dataset_quality.py), [notes](docs/full_train_subset.md)).
-
-The base dataset split, hand-crafted features, transfer learning and Grad-CAM, and the evaluation and robustness framework were built by my teammates. See the [contributors](https://github.com/katesu7/Fourleaf_9517_Project/graphs/contributors) and commit history.
 
 ## Quick start
 

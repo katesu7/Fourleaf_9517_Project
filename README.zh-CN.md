@@ -4,7 +4,7 @@
 
 500 个外观相近的物种，每类只有 40 张训练图，图像分类模型能做到什么程度？本项目在 [iNaturalist 2021](https://github.com/visipedia/inat_comp/tree/master/2021) 的固定子集上，用同一套数据划分和评测流程，对比了手工特征、从零训练的 CNN 和 ImageNet 迁移学习。
 
-UNSW COMP9517（计算机视觉）课程小组项目，2026 年。
+UNSW COMP9517（计算机视觉）课程小组项目（5 人，见[贡献者](https://github.com/katesu7/Fourleaf_9517_Project/graphs/contributors)），2026 年。
 
 ## 结果
 
@@ -36,15 +36,6 @@ UNSW COMP9517（计算机视觉）课程小组项目，2026 年。
 局限：多数配置只训练了一个随机种子。2 万张和 12.9 万张的从零训练在优化器和轮数上也不同，两者的差距不能全部归因于数据量。
 
 完整表格、消融实验和鲁棒性结果见 [`results/`](results)。
-
-## 我负责的部分
-
-这是 5 人小组项目，我（Kate Su，[@katesu7](https://github.com/katesu7)）负责：
-
-- 从零训练 ResNet18 的完整流程：训练、预测，以及数据增强和优化器的对比实验（[`src/scratch/`](src/scratch)）；
-- 把训练集从 2 万张扩充到约 12.9 万张：生成元数据、从官方压缩包中按需提取图片、图像质量扫描与去重（[`scripts/build_full_train_subset.py`](scripts/build_full_train_subset.py)、[`scripts/scan_dataset_quality.py`](scripts/scan_dataset_quality.py)、[说明](docs/full_train_subset.md)）。
-
-基础数据划分、手工特征方法、迁移学习与 Grad-CAM、评测与鲁棒性框架由组员完成，详见[贡献者](https://github.com/katesu7/Fourleaf_9517_Project/graphs/contributors)和提交记录。
 
 ## 快速开始
 
