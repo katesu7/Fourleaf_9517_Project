@@ -69,10 +69,6 @@ outputs/traditional/<method>/dev/<run-name>/
 logs/traditional/<method>/<run-name>.log
 ```
 
-The root-level `run_hog_sweep.sh` and `run_sift_sweep.sh` files remain as thin
-compatibility wrappers. New automation should call `comp9517 sweep-hog` or
-`comp9517 sweep-sift` directly.
-
 ## Evaluation and analysis
 
 | Command | Purpose |

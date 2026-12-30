@@ -20,8 +20,8 @@ data/subset/**
 outputs/**
 !outputs/.gitkeep
 demo/evaluation_mvp/expected_output/*.png
-report/generated/*.png
-report/generated/*.pdf
+results/*.png
+results/*.pdf
 
 # Models and experiment logs are not versioned.
 checkpoints/
